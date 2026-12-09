@@ -14,7 +14,7 @@
    1) Copia una línea de la lista TOURS de abajo.
    2) Cambia la clave por el nombre de la carpeta de la página
       (ej: "santorini"), el nombre, el código del tour y la foto.
-   3) El "tema" debe ser uno de los de TEMAS (lemont, chiguiros, colina).
+   3) El "tema" debe ser uno de los de TEMAS (lemont, chiguiros, colina, santorini, hacienda).
       Si el proyecto tiene colores nuevos, copia un tema y cámbialo.
    El código del tour es lo que va al final del enlace de Kuula:
       https://kuula.co/share/collection/7Mlst  →  "7Mlst"
@@ -40,6 +40,14 @@
     "colina-campestre-reservado": {
       tema: "colina", nombre: "Colina Campestre Reservado", corto: "Colina Campestre",
       kuula: "7M4My", portada: "img/aerial-panorama.jpg"
+    },
+    "santorini": {
+      tema: "santorini", nombre: "Condominio Santorini", corto: "Santorini",
+      kuula: "7cFCx", portada: "img/f-aerea-lotes.jpg"
+    },
+    "hacienda-inglesa": {
+      tema: "hacienda", nombre: "Hacienda Inglesa Club Campestre", corto: "Hacienda Inglesa",
+      kuula: "71jvt", portada: "img/g1.jpg"
     }
   };
 
@@ -70,6 +78,21 @@
       ftit: "var(--ff-d,'Cormorant Garamond',Georgia,serif)", ftxt: "var(--ff-b,'Karla',system-ui,sans-serif)",
       ptit: "300", espaciado: "-.01em", cursiva: "italic",
       boton: "var(--crema-logo,#ecd8a6)", botonTx: "var(--oliva,#3d4536)", radio: "2px"
+    },
+    santorini: {
+      fondo: "var(--crema,#faf9f6)", tx: "var(--negro,#151515)", suave: "var(--gris,#6f6f68)",
+      acento: "var(--verde-osc,#3d5c1f)", linea: "var(--linea,#e3e1d9)",
+      ftit: "'Newsreader',Georgia,serif", ftxt: "'Manrope',system-ui,sans-serif",
+      ptit: "400", espaciado: "-.015em", cursiva: "normal",
+      boton: "var(--verde-osc,#3d5c1f)", botonTx: "#ffffff", radio: "100px"
+    },
+    hacienda: {
+      fondo: "var(--verde-osc,#102a24)", tx: "var(--crema,#fff8eb)", suave: "var(--crema-3,#d9cfb6)",
+      acento: "var(--dorado,#fdd884)", linea: "var(--linea,rgba(253,216,132,.30))",
+      ftit: "var(--tit,'Poppins',system-ui,sans-serif)", ftxt: "var(--txt,'Inter',system-ui,sans-serif)",
+      ptit: "500", espaciado: "-.01em", cursiva: "normal",
+      boton: "var(--grad-oro,linear-gradient(135deg,#ffe9b0,#fdd884 45%,#d9a943))",
+      botonTx: "var(--verde-osc,#102a24)", radio: "100px"
     }
   };
 
