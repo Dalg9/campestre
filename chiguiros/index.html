@@ -6,6 +6,20 @@
 <title>Los Chigüiros Club Campestre — Etapa Flor Morado con escritura individual | Villavicencio</title>
 <meta name="description" content="Etapa Flor Morado: lotes campestres con escritura individual en Los Chigüiros Club Campestre, vía Villavicencio – Puerto López. Club con piscina, laguna, canchas y sendero ecológico." />
 
+<link rel="canonical" href="https://alianzaempresarial.co/chiguiros/" />
+<meta name="theme-color" content="#1b1512" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1512'/%3E%3Ccircle cx='32' cy='38' r='14' fill='%23eb8842'/%3E%3Cpath d='M8 46h48v6H8z' fill='%2359722f'/%3E%3Cpath d='M32 8v8M12 22l6 5M52 22l-6 5' stroke='%23f6b45f' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_CO" />
+<meta property="og:site_name" content="Daniel López Bienes Raíces" />
+<meta property="og:title" content="Los Chigüiros Club Campestre — Etapa Flor Morado | Villavicencio" />
+<meta property="og:description" content="Lotes campestres con escritura individual, club con piscina, laguna y sendero ecológico. Vía Villavicencio – Puerto López." />
+<meta property="og:url" content="https://alianzaempresarial.co/chiguiros/" />
+<meta property="og:image" content="https://alianzaempresarial.co/chiguiros/img/hero.jpg" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="772" />
+<meta name="twitter:card" content="summary_large_image" />
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -281,6 +295,37 @@ footer{ background:#120e0c; color:var(--crema-3); padding:54px 0 32px; text-alig
   *{ animation:none !important; transition:none !important; }
   .reveal{ opacity:1 !important; transform:none !important; }
 }
+
+/* ===== Wordmark del menú (nítido a cualquier tamaño) ===== */
+nav .logo{ display:flex; align-items:center; gap:10px; color:var(--crema); text-decoration:none; }
+.wm__sol{ width:34px; height:34px; flex:none; }
+.wm__t{ font-family:var(--tit); font-weight:600; letter-spacing:.04em; font-size:1.12rem; line-height:1; }
+.wm__t small{ display:block; font-weight:400; font-size:.56rem; letter-spacing:.3em; text-transform:uppercase; color:var(--ambar); margin-top:5px; }
+@media(max-width:520px){ .wm__t small{ display:none; } .wm__t{ font-size:1rem; } }
+
+/* ===== Plano de lotes ===== */
+.plano{ background:var(--crema-2); }
+.plano__head{ text-align:center; max-width:640px; margin:0 auto clamp(28px,5vw,44px); }
+.plano__head p{ color:var(--tinta-2); margin:14px auto 0; }
+.plano__caja{ position:relative; aspect-ratio:16/10; max-width:980px; margin:0 auto; border-radius:18px; overflow:hidden; background:var(--carbon); box-shadow:var(--sombra); }
+.plano__caja iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+.plano__portada{ position:absolute; inset:0; display:grid; place-content:center; justify-items:center; gap:16px; text-align:center; padding:20px;
+  background:linear-gradient(rgba(27,21,18,.72),rgba(27,21,18,.72)),url(img/am-piscina.jpg) center/cover; color:var(--crema); cursor:pointer; border:0; width:100%; font:inherit; }
+.plano__portada[hidden]{ display:none; }
+.plano__portada b{ font-family:var(--tit); font-size:clamp(1.1rem,3vw,1.6rem); font-weight:500; }
+.plano__portada span.btn2{ background:var(--grad-sol); color:var(--carbon); font-family:var(--tit); font-weight:700; letter-spacing:.1em; text-transform:uppercase; font-size:.76rem; padding:14px 30px; border-radius:100px; }
+.plano__nota{ text-align:center; margin-top:18px; font-size:.86rem; color:var(--tinta-2); }
+.plano__nota a{ color:var(--sol-2); font-weight:600; }
+
+/* ===== Lo que ya trae el proyecto ===== */
+.trae{ background:var(--crema); }
+.trae__head{ text-align:center; max-width:640px; margin:0 auto clamp(30px,5vw,48px); }
+.trae__grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; }
+.trae__c{ background:#fff; border:1px solid rgba(36,28,23,.08); border-radius:16px; padding:24px 22px; box-shadow:0 6px 22px rgba(36,28,23,.06); }
+.trae__c h3{ font-family:var(--tit); font-weight:600; font-size:1.02rem; color:var(--tinta); margin-bottom:8px; }
+.trae__c h3::before{ content:""; display:block; width:28px; height:3px; border-radius:3px; background:var(--grad-sol); margin-bottom:12px; }
+.trae__c p{ font-size:.9rem; color:var(--tinta-2); margin:0; }
+.hero__logo,.foot__logo{ height:auto; border-radius:14px; }
 </style>
 <script src="../asesores.js"></script>
 <script src="../tours360.js" defer></script>
@@ -292,7 +337,10 @@ footer{ background:#120e0c; color:var(--crema-3); padding:54px 0 32px; text-alig
 
 <!-- ===================== NAV ===================== -->
 <nav id="nav">
-  <a class="logo" href="#top" aria-label="Los Chigüiros Club Campestre"><img src="img/logo-ch-crema.png" alt="Los Chigüiros Club Campestre" /></a>
+  <a class="logo" href="#top" aria-label="Los Chigüiros Club Campestre">
+    <svg class="wm__sol" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="38" r="14" fill="#eb8842"/><path d="M6 46h52v5H6z" fill="#59722f"/><path d="M32 8v8M12 22l6 5M52 22l-6 5" stroke="#f6b45f" stroke-width="4" stroke-linecap="round"/></svg>
+    <span class="wm__t">Los Chigüiros<small>Club Campestre</small></span>
+  </a>
   <div class="nav-btns">
     <!-- Si esta página va en OTRO repositorio, cambia href por: https://dalg9.github.io/campestre/ -->
     <a class="btn-nav oculta-movil" href="../">← Todos los proyectos</a>
@@ -304,7 +352,7 @@ footer{ background:#120e0c; color:var(--crema-3); padding:54px 0 32px; text-alig
 <header class="hero" id="top">
   <div class="hero__bg" id="heroBg"></div>
   <div class="hero__inner">
-    <img class="hero__logo" src="img/logo-ch-crema.png" alt="Los Chigüiros Club Campestre" />
+    <img class="hero__logo" src="https://api.alianzaempresarial.com.co/storage/proyectos/logos/056067c6-2498-4b4d-b6e5-c9e68a3773b5.webp" alt="Los Chigüiros Club Campestre" width="547" height="365" onerror="this.onerror=null;this.src='img/logo-ch-crema.png';this.style.borderRadius=0" />
     <div class="sello">Etapa Flor Morado · Escritura individual</div>
     <p class="hero__sub">Club campestre sobre la vía <b>Villavicencio – Puerto López</b></p>
     <div class="hero__line"></div>
@@ -329,7 +377,8 @@ footer{ background:#120e0c; color:var(--crema-3); padding:54px 0 32px; text-alig
         <p><b>Importante:</b> las demás etapas del proyecto se manejan bajo otra modalidad. Si buscas escritura individual, tu etapa es <b>Flor Morado</b>.</p>
       </div>
       <div class="cifras">
-        <!-- PENDIENTE: cuando Daniel confirme número de lotes y áreas en m² de Flor Morado, agregarlos aquí como una cifra más -->
+        <!-- PENDIENTE: áreas en m² de los lotes de Flor Morado -->
+        <div class="cifra reveal d1"><div class="n"><span data-cuenta="87">0</span></div><div class="l">Unidades en la etapa</div></div>
         <div class="cifra reveal d1"><div class="n">100<small>%</small></div><div class="l">Escritura individual</div></div>
         <div class="cifra reveal d2"><div class="n"><span data-cuenta="6">0</span></div><div class="l">Zonas sociales</div></div>
         <div class="cifra reveal d3"><div class="n">100<small> m²</small></div><div class="l">Piscina del club</div></div>
@@ -352,6 +401,42 @@ footer{ background:#120e0c; color:var(--crema-3); padding:54px 0 32px; text-alig
     </div>
     <div class="amen__grid" id="amenGrid"></div>
     <div class="extras reveal" id="extras"></div>
+  </div>
+</section>
+
+<!-- ===================== PLANO DE LOTES ===================== -->
+<section class="plano pad" id="plano">
+  <div class="wrap">
+    <div class="plano__head">
+      <span class="eyebrow reveal">Elige con calma</span>
+      <h2 class="titulo reveal d1">Plano de la etapa <span class="sol-t">Flor Morado</span></h2>
+      <p class="reveal d2">Mira la distribución de los lotes sobre el terreno, junto a la laguna y las zonas del club. Pídeme los lotes disponibles y te los muestro.</p>
+    </div>
+    <div class="plano__caja reveal d2" id="planoCaja">
+      <button class="plano__portada" id="planoBtn" type="button" aria-label="Ver el plano de Flor Morado">
+        <b>Plano de lotes · Flor Morado</b>
+        <span class="btn2">Ver plano</span>
+      </button>
+    </div>
+    <p class="plano__nota">¿Lo ves pequeño? <a href="https://www.canva.com/design/DAHTNmjqd7o/Lukmky-9NKRr_70i-X0Yew/view" target="_blank" rel="noopener">Ábrelo en pantalla completa</a></p>
+  </div>
+</section>
+
+<!-- ===================== LO QUE YA TRAE ===================== -->
+<section class="trae pad" id="incluye">
+  <div class="wrap">
+    <div class="trae__head">
+      <span class="eyebrow reveal">Infraestructura</span>
+      <h2 class="titulo reveal d1">Lo que ya <span class="sol-t">trae el proyecto</span></h2>
+    </div>
+    <div class="trae__grid">
+      <div class="trae__c reveal d1"><h3>Agua</h3><p>Acueducto con punto de agua para cada parcela.</p></div>
+      <div class="trae__c reveal d2"><h3>Energía</h3><p>Red eléctrica ecológica.</p></div>
+      <div class="trae__c reveal d3"><h3>Vías</h3><p>Vías vibrocompactadas con sardineles.</p></div>
+      <div class="trae__c reveal d1"><h3>Lotes delimitados</h3><p>Parcelas marcadas con postes de concreto.</p></div>
+      <div class="trae__c reveal d2"><h3>Diseños de casa</h3><p>Diseños de casa con presupuesto incluido, para que sepas cuánto cuesta construir.</p></div>
+      <div class="trae__c reveal d3"><h3>Locales comerciales</h3><p>8 locales en el proyecto: 4 esquineros de 45 m² y 4 medianeros de 35 m².</p></div>
+    </div>
   </div>
 </section>
 
@@ -434,7 +519,7 @@ footer{ background:#120e0c; color:var(--crema-3); padding:54px 0 32px; text-alig
 <!-- ===================== FOOTER ===================== -->
 <footer>
   <div class="wrap">
-    <img class="foot__logo" src="img/logo-ch-crema.png" alt="Los Chigüiros Club Campestre" />
+    <img class="foot__logo" src="https://api.alianzaempresarial.com.co/storage/proyectos/logos/056067c6-2498-4b4d-b6e5-c9e68a3773b5.webp" alt="Los Chigüiros Club Campestre" width="547" height="365" onerror="this.onerror=null;this.src='img/logo-ch-crema.png';this.style.borderRadius=0" />
     <p class="foot__k">Un proyecto de</p>
     <p class="foot__constructora">Innova Proyectos y Desarrollos Inmobiliarios S.A.S.</p>
     <p class="foot__copy">© 2026 Los Chigüiros Club Campestre · Vía Villavicencio – Puerto López, Meta<br>
@@ -454,8 +539,7 @@ footer{ background:#120e0c; color:var(--crema-3); padding:54px 0 32px; text-alig
 /* ============================================================
    DATOS — todo lo de aquí viene de la ficha técnica del proyecto.
    PENDIENTES POR CONFIRMAR (no inventados, no publicados):
-     · número de etapas del proyecto (ficha dice 2, Daniel indica 4)
-     · número de lotes y áreas en m² de la Etapa Flor Morado
+     · áreas en m² de los lotes de la Etapa Flor Morado (87 unidades confirmadas por la constructora; 4 etapas en total)
      · fecha de entrega específica de Flor Morado
      · precios y formas de pago
    ============================================================ */
@@ -645,6 +729,17 @@ form.addEventListener('submit', async e=>{
   finally{ btn.disabled=false; btn.textContent='Enviar mis datos'; }
 });
 function aviso(t,tipo){ msg.className='msg '+tipo; msg.textContent=t; btn.disabled=false; btn.textContent='Enviar mis datos'; }
+/* Plano de lotes: se carga solo al tocar, para no frenar la página */
+(function(){
+  const b=document.getElementById('planoBtn'), caja=document.getElementById('planoCaja');
+  if(!b||!caja) return;
+  b.addEventListener('click',function(){
+    const f=document.createElement('iframe');
+    f.src='https://www.canva.com/design/DAHTNmjqd7o/Lukmky-9NKRr_70i-X0Yew/view?embed';
+    f.title='Plano de lotes Etapa Flor Morado'; f.allowFullscreen=true; f.loading='eager';
+    caja.appendChild(f); b.hidden=true;
+  });
+})();
 </script>
 </body>
 </html>
